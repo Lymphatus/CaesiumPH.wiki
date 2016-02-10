@@ -1,4 +1,3 @@
-### Submitting a translation
 CaesiumPH is written in Qt and its strings are stored in .ts files, which are plain XML. This file is then converted to a .qm binary file, used by the application while running.  
 
 This process has three main steps: translation, release and pull.  
