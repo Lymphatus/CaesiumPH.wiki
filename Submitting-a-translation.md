@@ -7,7 +7,7 @@ This page will show you the "Qt way" to translate files and how you can submit t
 
 #### Step 1: Translate
 ##### Download the Qt Linguist tool
-The Qt Linguist tool is available for through the Qt distribution. You can get it at [their official page](http://www.qt.io/download-open-source/).
+The Qt Linguist tool is available through the Qt distribution. You can get it at [their official page](http://www.qt.io/download-open-source/).
 ##### Get the base .ts file
 Once you have installed the Qt framework, you can start by getting the official base .ts file from the repository. [Fork](https://guides.github.com/activities/forking/) the CaesiumPH repository and navigate to the `translation` folder. You will have a `caesiumph_en_US.ts` file in there, and that's all you need to get started. 
 ##### Start with the translation
